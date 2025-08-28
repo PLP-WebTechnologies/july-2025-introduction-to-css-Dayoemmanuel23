@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS Box Model Example</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <h1>Understanding the CSS Box Model</h1>
+        <p>A practical demonstration of selectors, styling, and layout</p>
+    </header>
+    
+    <nav>
+        <ul>
+            <li><a href="#box-model">Box Model</a></li>
+            <li><a href="#selectors">Selectors</a></li>
+            <li><a href="#layout">Layout</a></li>
+            <li><a href="#examples">Examples</a></li>
+        </ul>
+    </nav>
+    
+    <main>
+        <section id="intro">
+            <h2>What is the CSS Box Model?</h2>
+            <p>Every element in web design is a rectangular box. The CSS box model describes how these boxes are sized and positioned.</p>
+            <div class="box-model-diagram">
+                <div class="content">Content</div>
+            </div>
+        </section>
+        
+        <section id="components">
+            <h2>Box Model Components</h2>
+            <div class="card-container">
+                <div class="card">
+                    <h3>Content</h3>
+                    <p>The actual content of the box, where text and images appear.</p>
+                </div>
+                <div class="card">
+                    <h3>Padding</h3>
+                    <p>Clears an area around the content. The space inside the box.</p>
+                </div>
+                <div class="card">
+                    <h3>Border</h3>
+                    <p>A border that goes around the padding and content.</p>
+                </div>
+                <div class="card">
+                    <h3>Margin</h3>
+                    <p>The space outside the border. It separates the box from other elements.</p>
+                </div>
+            </div>
+        </section>
+        
+        <section id="examples">
+            <h2>Practical Examples</h2>
+            <div class="example">
+                <div class="box box1">Box with small padding and margin</div>
+                <div class="box box2">Box with large padding and margin</div>
+                <div class="box box3">Box with border and no padding</div>
+            </div>
+        </section>
+    </main>
+    
+    <aside>
+        <h3>CSS Tips</h3>
+        <ul>
+            <li>Use consistent spacing throughout your design</li>
+            <li>Remember that margins can collapse between elements</li>
+            <li>Box-sizing: border-box includes padding and border in element's width</li>
+        </ul>
+    </aside>
+    
+    <footer>
+        <p>&copy; 2025 CSS Box Model Example. Created for educational purposes.</p>
+    </footer>
+</body>
+</html>
